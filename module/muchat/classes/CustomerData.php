@@ -26,7 +26,26 @@ final class MuchatCustomerData
         foreach (Hook::getHookModuleExecList('actionMuchatCustomerPhone') ?: [] as $module) {
             $choices['module:'.$module['module']] = $module['module'];
         }
+        if (Module::isEnabled('psy_smartlogin')) {
+            $choices['smartlogin'] = 'Prestayar SmartLogin';
+        }
         return $choices;
+    }
+
+    /** Prestayar SmartLogin keeps each customer's mobile and marks it valid after an SMS code. */
+    private static function smartLoginPhone($customer)
+    {
+        // SmartLogin accepts Iranian mobile numbers, e.g. 09121234567, whatever the shop country.
+        $country = 'IR';
+        try {
+            $row = Db::getInstance()->getRow('SELECT mobile_number,mobile_valid FROM '._DB_PREFIX_.'psylogin_customers_mobile
+                WHERE mobile_id_customer='.(int) $customer->id.' ORDER BY mobile_valid DESC,mobile_updated DESC,mobile_id DESC', false);
+        } catch (Throwable $e) {
+            PrestaShopLogger::addLog('Muchat could not read SmartLogin mobile numbers.', 2);
+            return null;
+        }
+        return $row ? ['number' => (string) $row['mobile_number'], 'region' => $country,
+            'verified' => 1 === (int) $row['mobile_valid']] : null;
     }
 
     public static function profile($customer, $shop, $source)
@@ -38,7 +57,12 @@ final class MuchatCustomerData
             $data['email'] = $customer->email;
         }
         $phones = [];
-        if ($source && isset(self::phoneSources()[$source])) {
+        // Automatic (empty) prefers SmartLogin's number when the module is active.
+        if (('smartlogin' === $source || '' === (string) $source) && Module::isEnabled('psy_smartlogin')) {
+            if ($phone = self::smartLoginPhone($customer)) {
+                $phones[] = $phone;
+            }
+        } elseif ($source && isset(self::phoneSources()[$source])) {
             list($type, $key) = explode(':', $source, 2);
             if ('customer' === $type) {
                 $phones[] = ['number' => (string) $customer->$key, 'region' => $country];

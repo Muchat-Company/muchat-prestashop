@@ -33,7 +33,7 @@ scripts/sync-catalog.sh
 
 ## اینتگریشن موچت
 
-[دریافت ZIP نسخهٔ ۱٫۲٫۰](http://localhost:3000/integrations/muchat-prestashop-1.2.0.zip) · [راهنمای فروشنده](module/muchat/README.md) · [انتشار و آزمون](tests/acceptance.md)
+[دریافت ZIP نسخهٔ ۱٫۲٫۱](http://localhost:3000/integrations/muchat-prestashop-1.2.1.zip) · [راهنمای فروشنده](module/muchat/README.md) · [انتشار و آزمون](tests/acceptance.md)
 
 فروشگاه ۹٫۲ روی پورت ۸۰۹۶ به موچت آزمایشی محلی وصل است. فروشگاه ۸٫۲ روی پورت ۸۰۹۷ داده‌های نمایشی و سفارش‌های آزمایش کارایی دارد. برای اجرای مجدد زمان‌بند و پردازشگرهای اختصاصی پس از راه‌اندازی بک‌اند و سرویس‌های محلی موچت، دستور زیر را از این پوشه اجرا کنید. شناسهٔ فرایندها و گزارش‌ها در پوشهٔ محلی `data/workers` هستند.
 

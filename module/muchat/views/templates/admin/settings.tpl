@@ -185,12 +185,12 @@
         <label class="control-label col-lg-3" for="muchat-phone">{l s='Customer mobile number' mod='muchat'}</label>
         <div class="col-lg-9">
           <select id="muchat-phone" name="phone_source">
-            <option value="">{l s='Latest billing address (default)' mod='muchat'}</option>
+            <option value="">{l s='Automatic (default)' mod='muchat'}</option>
             {foreach from=$muchat_phone_sources key=key item=label}
               <option value="{$key|escape:'html':'UTF-8'}"{if $key == $muchat_phone_source} selected{/if}>{$label|escape:'html':'UTF-8'}</option>
             {/foreach}
           </select>
-          <p class="help-block">{l s='Where to read the customer’s mobile number. Billing numbers are unverified. An SMS login module can provide a verified number.' mod='muchat'}</p>
+          <p class="help-block">{l s='Where to read the customer’s mobile number. Automatic uses Prestayar SmartLogin when it is installed, then the latest billing address. Numbers confirmed by SMS are marked as verified; billing numbers are not.' mod='muchat'}</p>
         </div>
       </div>
       <div class="form-group">

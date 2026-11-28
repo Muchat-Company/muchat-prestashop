@@ -24,7 +24,7 @@ class Muchat extends Module
     {
         $this->name = 'muchat';
         $this->tab = 'front_office_features';
-        $this->version = '1.2.0';
+        $this->version = '1.2.1';
         $this->author = 'Muchat';
         $this->bootstrap = true;
         $this->need_instance = 0;

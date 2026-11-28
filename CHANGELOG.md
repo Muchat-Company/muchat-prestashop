@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 — 2026-11-28
+
+- Built-in support for Prestayar SmartLogin (ورودیار, `psy_smartlogin`). When it is active, the customer's mobile number comes from SmartLogin; a number confirmed by SMS (`mobile_valid`) is sent as verified. SmartLogin can also be chosen explicitly as the mobile source.
+- The default mobile source is now **Automatic**: SmartLogin when installed, then the latest billing address.
+
 ## 1.2.0 — 2026-11-28
 
 - Back office menu entry **Sell → Muchat** that opens the settings page. Added on install and on upgrade, removed on uninstall.

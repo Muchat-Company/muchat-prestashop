@@ -23,12 +23,13 @@ version = re.search(
 ).group(1)
 out = directory / f"muchat-prestashop-{version}.zip"
 # Use the release timestamp so PHP and Smarty see modified files after an upgrade.
-release_time = datetime(2026, 11, 28, 18, 0, tzinfo=timezone.utc)
+release_time = datetime(2026, 11, 28, 20, 0, tzinfo=timezone.utc)
 epoch = int(os.environ.get("SOURCE_DATE_EPOCH", release_time.timestamp()))
 zip_time = datetime.fromtimestamp(epoch, timezone.utc).timetuple()[:6]
 with zipfile.ZipFile(out, "w") as archive:
     for path in sorted(source.rglob("*")):
-        if path.is_file():
+        # Skip editor and Finder metadata such as .DS_Store.
+        if path.is_file() and not path.name.startswith("."):
             info = zipfile.ZipInfo(
                 path.relative_to(source.parent).as_posix(), zip_time
             )
