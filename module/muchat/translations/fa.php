@@ -1,0 +1,96 @@
+<?php
+/**
+ * Muchat for PrestaShop
+ *
+ * @author    Muchat
+ * @copyright Since 2025 Muchat
+ * @license   Proprietary. All rights reserved.
+ */
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{muchat}prestashop>muchat_043fbad22ede74737144f117d791d8ec'] = 'ویجت را در بخش زیر روشن کنید یا ویجت وب‌سایت این موچت را در داشبورد بررسی کنید.';
+$_MODULE['<{muchat}prestashop>muchat_11035a6e3e5aceb6563c44c6e464e577'] = 'پیگیری سفارش';
+$_MODULE['<{muchat}prestashop>muchat_22d8610cff4e6de7416f60068c935906'] = 'در مدت کوتاهی بیش از حد بررسی شد. یک دقیقه صبر کنید و دوباره تلاش کنید.';
+$_MODULE['<{muchat}prestashop>muchat_47acef347c0ac5e3df96b80fe4a6a4e0'] = 'گفت‌وگوی هوشمند که در فروشگاه شما به مشتری‌ها پاسخ می‌دهد، محصول پیدا می‌کند و سفارش را پیگیری می‌کند.';
+$_MODULE['<{muchat}prestashop>muchat_4c5a0b87e301baca1dd42144f29c3e24'] = 'فروشگاه شما به موچت متصل شد.';
+$_MODULE['<{muchat}prestashop>muchat_57484398c4365fee9d8443ed3fab1f44'] = 'موچت نتوانست کاتالوگ را بخواند. مطمئن شوید فروشگاه از طریق HTTPS در دسترس است.';
+$_MODULE['<{muchat}prestashop>muchat_5cba41499c90e3960d9b3c638e56c852'] = 'صفحه را دوباره باز کنید و تلاش کنید.';
+$_MODULE['<{muchat}prestashop>muchat_5eacc67e32367f99ea7b47fcea2e2382'] = 'اتصال کامل نشد. از تنظیمات ماژول دوباره متصل شوید.';
+$_MODULE['<{muchat}prestashop>muchat_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'تنظیمات ذخیره شد.';
+$_MODULE['<{muchat}prestashop>muchat_9fd55d839b3f2cfb8346bab510c65862'] = 'با حذف ماژول، اتصال فروشگاه به موچت قطع و تنظیمات آن پاک می‌شود. ادامه می‌دهید؟';
+$_MODULE['<{muchat}prestashop>muchat_a4ee4738a1d34d22823cb91047faee44'] = 'ارتباط با موچت برقرار نشد. اتصال فروشگاه را بررسی کنید.';
+$_MODULE['<{muchat}prestashop>muchat_c250f8d2b9d028ea301e26d63753c308'] = 'اتصال بررسی شد.';
+$_MODULE['<{muchat}prestashop>muchat_f83e2e089b3c1be6b15f0e316398d0c0'] = 'خط %s الگوهای مسیر را با راهنما بررسی کنید. تنظیمات قبلی همچنان فعال‌اند.';
+$_MODULE['<{muchat}prestashop>muchat_c692228a3b30b96d495e475e47f46ae1'] = 'اتصال فروشگاه به موچت قطع شد.';
+$_MODULE['<{muchat}prestashop>muchat_cb3311d5f06b56717576f327970d3297'] = 'منبع شماره و فیلدهای رهگیری انتخاب‌شده را بررسی کنید و دوباره ذخیره کنید.';
+$_MODULE['<{muchat}prestashop>muchat_cc5816dfff0287c8e6b74742fc685496'] = 'گزینه‌های نمایش و الگوهای مسیر را بررسی کنید. تنظیمات قبلی همچنان فعال‌اند.';
+$_MODULE['<{muchat}prestashop>muchat_cec5987965b2309363e8da1b9072c9a9'] = 'جست‌وجوی محصول';
+$_MODULE['<{muchat}prestashop>muchat_d1f3f5cc782f9caaed1ae5731c3e67a7'] = 'اکشن پیگیری سفارش این موچت را در داشبورد فعال کنید.';
+$_MODULE['<{muchat}prestashop>muchat_d805e90634c905c8524144699267cc83'] = 'گزینهٔ «شناسایی مشتریان واردشده» را در بخش زیر روشن کنید.';
+$_MODULE['<{muchat}prestashop>muchat_dc64f948f9bef6f3187bdf379ab51fb1'] = 'ویجت گفت‌وگو';
+$_MODULE['<{muchat}prestashop>muchat_e2a8cdbc14bd6e3b3f8a34d3e45894b1'] = 'شناسایی مشتری واردشده';
+$_MODULE['<{muchat}prestashop>muchat_e5113f38fd07ef1c6e735dc44cd0f41c'] = 'فروشگاهی را انتخاب کنید که در آن اجازهٔ تنظیم ماژول دارید.';
+$_MODULE['<{muchat}prestashop>muchat_fc23ca943879c504b44f14e9a3157dd4'] = 'موچت با پرستاشاپ ۸٫۲ و ۹٫۲ یا بالاتر کار می‌کند. پرستاشاپ را به‌روز کنید و ماژول را دوباره نصب کنید.';
+$_MODULE['<{muchat}prestashop>settings_019f0be24f0df81f88433de0b5e02192'] = 'حداکثر ۱۰۰ الگو، ۲۰۰ نویسه در هر الگو و دو ستاره (*) در هر خط مجاز است. حروف بزرگ و کوچک انگلیسی جداگانه تطبیق داده می‌شوند.';
+$_MODULE['<{muchat}prestashop>settings_01d4dc82bd4945f601126ba5e78eb7b2'] = 'محل نمایش';
+$_MODULE['<{muchat}prestashop>settings_037d9fe58e4147c2d327fe1c2b4596cd'] = 'هر مسیر را در یک خط بنویسید. اگر فهرست خالی باشد، ویجت همه‌جا نمایش داده می‌شود.';
+$_MODULE['<{muchat}prestashop>settings_064cdea581dcc9cd2ebec7cb182866de'] = 'باز کردن داشبورد موچت';
+$_MODULE['<{muchat}prestashop>settings_0a51966fbaae880e73bbc804e3890445'] = '/راهنما/*';
+$_MODULE['<{muchat}prestashop>settings_0a7f0190ebd0d547fbaef78caf6fbdfc'] = 'موچتی را انتخاب کنید که به مشتری‌های این فروشگاه پاسخ می‌دهد.';
+$_MODULE['<{muchat}prestashop>settings_11035a6e3e5aceb6563c44c6e464e577'] = 'پیگیری سفارش';
+$_MODULE['<{muchat}prestashop>settings_19a49f34904034cf435ad04b403b16e1'] = 'کد و لینک رهگیری حامل خودکار ارسال می‌شود. ماژول‌های ارسال سازگار می‌توانند فیلدهای بیشتری اینجا اضافه کنند.';
+$_MODULE['<{muchat}prestashop>settings_1efd4e8de2cb51d8ad902abf8412fe6e'] = 'توضیح برای دستیار';
+$_MODULE['<{muchat}prestashop>settings_23a4d0e15b5f1efadfc2ab1720636243'] = 'از این نسخه، نمایش بر اساس مسیر محاسبه می‌شود. برای انتخاب‌هایی که قبلاً با نوع صفحه ثبت کرده‌اید، مسیر دلخواه را وارد و ذخیره کنید.';
+$_MODULE['<{muchat}prestashop>settings_26048b3dac03a24bfbe75c8e1c7cdfc7'] = 'مسیر صفحه‌ها';
+$_MODULE['<{muchat}prestashop>settings_3a31fa24e463f56bd9d623272e8dfa8c'] = 'روی «اتصال به موچت» بزنید و وارد شوید یا حساب رایگان بسازید.';
+$_MODULE['<{muchat}prestashop>settings_3c720e247dabb97102df2340b1317739'] = 'در هر صفحه‌ای که انتخاب کنید به سؤال مشتری‌ها پاسخ می‌دهد.';
+$_MODULE['<{muchat}prestashop>settings_3e7e1a50abc1d2f38b2b3d24392260f0'] = 'اگر از کش کامل صفحه یا CDN استفاده می‌کنید، پس از ذخیره کش صفحه‌های فروشگاه را پاک کنید.';
+$_MODULE['<{muchat}prestashop>settings_42ae25231906c83927831e0ef7c317ac'] = 'قطع اتصال';
+$_MODULE['<{muchat}prestashop>settings_4851031935fa4bfa467a88037a3988bb'] = 'دستیار هوشمندی که در همین فروشگاه به مشتری‌ها پاسخ می‌دهد، محصول پیدا می‌کند و سفارش را پیگیری می‌کند.';
+$_MODULE['<{muchat}prestashop>settings_6194f6736a42e3acefda3bc93fdb3130'] = 'آخرین نشانی صورتحساب (پیش‌فرض)';
+$_MODULE['<{muchat}prestashop>settings_58ad3136ca2b4b6708602b8bc4899dde'] = 'اتصال این فروشگاه به موچت قطع شود؟ ویجت خاموش می‌شود و همگام‌سازی محصولات و پیگیری سفارش تا اتصال دوباره متوقف می‌شود.';
+$_MODULE['<{muchat}prestashop>settings_5a95a425f74314a96f13a2f136992178'] = 'ارسال';
+$_MODULE['<{muchat}prestashop>settings_5e837221bd6ddafffd75f3f23f47e8b6'] = 'نمایش ویجت گفت‌وگو';
+$_MODULE['<{muchat}prestashop>settings_60dde7a36aa69feb362d7341b652a3dc'] = 'اگر فروشگاه در ‎/store/‎ نصب شده، برای ‎/store/fa/cart‎ بنویسید ‎/fa/cart‎. حروف فارسی را می‌توانید خوانا و مستقیم وارد کنید.';
+$_MODULE['<{muchat}prestashop>settings_6899159ba811956a07eb810b837b03ba'] = 'با خاموش کردن، ویجت بدون قطع اتصال از فروشگاه پنهان می‌شود.';
+$_MODULE['<{muchat}prestashop>settings_697c1884f895f66d06690e0b8cef75e7'] = 'موچت';
+$_MODULE['<{muchat}prestashop>settings_f92a6af8166a3a90d59264538bfc17df'] = 'موچت شناسه و نام مشتری واردشده و در صورت وجود ایمیل و شمارهٔ موبایل او را دریافت می‌کند. مشتری بدون وارد کردن مشخصات تماس می‌تواند دربارهٔ سفارش‌های خودش بپرسد.';
+$_MODULE['<{muchat}prestashop>settings_6f16a5f8ff5d75ab84c018adacdfcbb7'] = 'فیلد';
+$_MODULE['<{muchat}prestashop>settings_710dba13e3056097d59e08f3e033b758'] = 'با فعال‌کردن این گزینه، فقط مشتریانی که وارد حساب فروشگاه شده‌اند ویجت را می‌بینند.';
+$_MODULE['<{muchat}prestashop>settings_7446050b848d839fe9847073ff94cfd6'] = 'موچت';
+$_MODULE['<{muchat}prestashop>settings_76ecc303611c0ad2bd795caae3fa240c'] = 'وضعیت همگام‌سازی، تعداد محصولات و تنظیمات پیگیری سفارش در داشبورد مدیریت می‌شوند.';
+$_MODULE['<{muchat}prestashop>settings_78ecdd76c4fa293e5d1d52d97dd02b25'] = 'نمایش فقط در مسیرهای زیر';
+$_MODULE['<{muchat}prestashop>settings_7a34f5aa4389612212f246b0322ed226'] = 'فقط مشتریان واردشده';
+$_MODULE['<{muchat}prestashop>settings_81360f3b211bffad256683a832ea4927'] = 'شمارهٔ موبایل مشتری';
+$_MODULE['<{muchat}prestashop>settings_81d581cae9e1ca07b3d73a6e38b8868a'] = 'نمایش در همه‌جا به‌جز مسیرهای زیر';
+$_MODULE['<{muchat}prestashop>settings_829eadc8e29caab50cc26bc6a451a1f1'] = 'فعال';
+$_MODULE['<{muchat}prestashop>settings_8c4cc8b5c9138275f1daed9470c03899'] = 'شناسایی مشتریان واردشده';
+$_MODULE['<{muchat}prestashop>settings_93cba07454f06a4a960172bbd6e2a435'] = 'بله';
+$_MODULE['<{muchat}prestashop>settings_99538b83e373286354592742f7fd82f2'] = 'صفحهٔ اصلی در ریشهٔ فروشگاه. اگر صفحهٔ اصلی فارسی روی ‎/fa/‎ باز می‌شود، ‎/fa‎ را هم در یک خط جدا بنویسید.';
+$_MODULE['<{muchat}prestashop>settings_a3c464580c8e116faba539fbb5bc139e'] = 'برای اطمینان از کارکرد ویجت، جست‌وجوی محصول و پیگیری سفارش، اتصال را بررسی کنید.';
+$_MODULE['<{muchat}prestashop>settings_ac2f1948d920772ec5c77ce30a63d347'] = 'آخرین بررسی:';
+$_MODULE['<{muchat}prestashop>settings_adfd8457217a99457830c7e81add24f8'] = 'بررسی اتصال';
+$_MODULE['<{muchat}prestashop>settings_b23007ba7cf10875b95455c8024418ec'] = 'از قیمت، تنوع و موجودی لحظه‌ای فروشگاه استفاده می‌کند.';
+$_MODULE['<{muchat}prestashop>settings_b42dc04dab00a4dd5d0a578411eb0158'] = 'برای یک صفحهٔ مشخص. اگر آدرس سبد خرید به ‎/cart?action=show‎ ختم می‌شود، فقط ‎/cart‎ را بنویسید.';
+$_MODULE['<{muchat}prestashop>settings_b69ef8b20b818e945607eef6b0757a3a'] = 'همهٔ مسیرهای زیرمجموعه، مثل ‎/راهنما/ارسال‎، را پوشش می‌دهد. برای خودِ ‎/راهنما‎ یک خط جدا اضافه کنید.';
+$_MODULE['<{muchat}prestashop>settings_bafd7322c6e97d25b6299b5d6fe8920b'] = 'خیر';
+$_MODULE['<{muchat}prestashop>settings_c08b1dcacd3f438f6df1fa935bf9029e'] = 'متصل به موچت';
+$_MODULE['<{muchat}prestashop>settings_c229d57f174ea0a77b1bca42ece25d21'] = 'فیلدهای رهگیری اضافه';
+$_MODULE['<{muchat}prestashop>settings_c2cc7082a89c1ad6631a2f66af5f00c0'] = 'اتصال';
+$_MODULE['<{muchat}prestashop>settings_c5a691a295b23b95b7730b11cd0eb7cf'] = 'هر مسیر را در یک خط بنویسید. اگر فهرست خالی باشد، ویجت هیچ‌جا نمایش داده نمی‌شود.';
+$_MODULE['<{muchat}prestashop>settings_c9cc8cce247e49bae79f15173ce97354'] = 'ذخیره';
+$_MODULE['<{muchat}prestashop>settings_cd09211df3c4763089b68bb32f43f6b0'] = 'شمارهٔ موبایل مشتری از کجا خوانده شود. شمارهٔ صورتحساب تأییدشده نیست. ماژول ورود پیامکی می‌تواند شمارهٔ تأییدشده بدهد.';
+$_MODULE['<{muchat}prestashop>settings_cec5987965b2309363e8da1b9072c9a9'] = 'جست‌وجوی محصولات';
+$_MODULE['<{muchat}prestashop>settings_d12c93b2d84bbd14249055bc8377af81'] = 'از آدرس صفحه، بخش بعد از ریشهٔ فروشگاه را با / وارد کنید. پیشوند زبان را نگه دارید و از ? یا # به بعد را حذف کنید.';
+$_MODULE['<{muchat}prestashop>settings_d58771cb7ade5c31ceef502e30f132e1'] = 'پس از تأیید هویت مشتری، وضعیت سفارش را نشان می‌دهد.';
+$_MODULE['<{muchat}prestashop>settings_db73789946f961047f72447f8a0c060b'] = 'نمونه‌ها و قواعد مسیر';
+$_MODULE['<{muchat}prestashop>settings_dc64f948f9bef6f3187bdf379ab51fb1'] = 'ویجت گفت‌وگو';
+$_MODULE['<{muchat}prestashop>settings_df19a1e2295778b1f573cfb72f0f5e77'] = 'خودکار به همین صفحه برمی‌گردید و همگام‌سازی محصولات همان لحظه شروع می‌شود.';
+$_MODULE['<{muchat}prestashop>settings_dfa0523e161a081bbe5602a351701d7d'] = 'اتصال به موچت';
+$_MODULE['<{muchat}prestashop>settings_dff061cff3390c13c62a3ad5f4eda13b'] = 'فروشگاه خود را به موچت وصل کنید';
+$_MODULE['<{muchat}prestashop>settings_eb52cc7499aa4f14b98800f8dbfb3107'] = 'مشتریان و سفارش‌ها';
+$_MODULE['<{muchat}prestashop>settings_ef2b9398993eb4d45493ba5dcd1c0fd2'] = 'فیلدهای انتخاب‌شده فقط پس از تأیید سفارش به مشتری نشان داده می‌شوند. حداکثر ۳۰ فیلد.';
+$_MODULE['<{muchat}prestashop>settings_f26a6528bc044eeb6348aa0d9f98eea5'] = 'اگر تفاوت دو آدرس فقط بعد از ? باشد، یک الگو برای هر دو اعمال می‌شود. برای تعریف قواعد جداگانه، «URL دوستانه» پرستاشاپ را فعال کنید.';
+$_MODULE['<{muchat}prestashop>settings_fac3fe2412127225c38982a35e9ae0d8'] = 'بررسی اتصال';
+$_MODULE['<{muchat}prestashop>settings_fdb0c388de01d545017cdf9ccf00eb72'] = 'فروشگاه';
+return $_MODULE;

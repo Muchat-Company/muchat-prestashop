@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+cd /var/www/html
+# The Persian RTL stylesheet generator expects this name during installation.
+ln -sfn "$PS_FOLDER_ADMIN" admin-dev
+runuser -u www-data -- php -d memory_limit=-1 install/index_cli.php \
+  --domain="$PS_DOMAIN" --db_server="$DB_SERVER" --db_name="$DB_NAME" \
+  --db_user="$DB_USER" --db_password="$DB_PASSWD" --prefix=ps_ \
+  --firstname=Muchat --lastname=Admin --email="$ADMIN_MAIL" --password="$ADMIN_PASSWD" \
+  --language=fa --country=ir --timezone=Asia/Tehran --name='فروشگاه تست موچت' \
+  --fixtures=0 --newsletter=0 --send_email=0 --ssl=0
+unlink admin-dev
+if [ -d install ]; then mv install /tmp/completed-muchat-installer; fi
+
+php /opt/muchat/scripts/fix-local-structured-data.php

@@ -1,0 +1,44 @@
+name: PrestaShop module
+on: [push, pull_request]
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [8.2.9-apache, 9.2.1-apache]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+          tools: composer
+      - run: composer install --no-interaction --no-progress
+      - run: find module -name '*.php' -print0 | xargs -0 -n1 php -l
+      # PHPStan resolves PrestaShop classes from the matching core release.
+      - run: |
+          id=$(docker create prestashop/prestashop:${{ matrix.tag }})
+          docker cp "$id:/var/www/html" ps-core
+          docker rm "$id"
+      - run: _PS_ROOT_DIR_="$PWD/ps-core" vendor/bin/phpstan analyse --no-progress --memory-limit=1G
+      - run: find module/muchat -type d -print0 | xargs -0 -I{} test -f {}/index.php
+  install:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [8.2.9-7.2-apache, 8.2.9-8.1-apache, 9.2.1-6.1-classic-8.1-apache, 9.2.1-6.1-classic-8.5-apache]
+    steps:
+      - uses: actions/checkout@v4
+      - run: tests/compatibility.sh "${{ matrix.tag }}"
+  package:
+    needs: [static, install]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test tests/widget-loader.test.cjs
+      - run: python3 scripts/build-module.py --output dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muchat-prestashop
+          path: dist/

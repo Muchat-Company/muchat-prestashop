@@ -1,0 +1,51 @@
+name: muchat-prestashop
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    command: ["--skip-log-bin", "--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    environment:
+      MARIADB_DATABASE: prestashop
+      MARIADB_USER: prestashop
+      MARIADB_PASSWORD: ${DB_PASSWD:?}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWD:?}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - database:/var/lib/mysql
+  shop:
+    image: prestashop/prestashop:9.2.1-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      MUCHAT_API_BASE: http://host.docker.internal:8000
+      MUCHAT_DASHBOARD_BASE: http://localhost:3000
+      MUCHAT_WIDGET_BASE: http://localhost:3001
+      DB_SERVER: db
+      DB_NAME: prestashop
+      DB_USER: prestashop
+      DB_PASSWD: ${DB_PASSWD:?}
+      PS_INSTALL_AUTO: "0"
+      PS_FOLDER_ADMIN: admin-muchat
+      PS_DOMAIN: localhost:8096
+      PS_LANGUAGE: fa
+      PS_COUNTRY: ir
+      PS_DEMO_MODE: "0"
+      ADMIN_MAIL: ${ADMIN_MAIL:?}
+      ADMIN_PASSWD: ${ADMIN_PASSWD:?}
+    ports:
+      - "127.0.0.1:8096:80"
+    volumes:
+      - shop:/var/www/html
+      - ./data/media:/var/www/html/img/p
+      - ./scripts/post-install:/tmp/post-install-scripts:ro
+      - ./scripts:/opt/muchat/scripts:ro
+      - ./data:/opt/muchat/data:ro
+volumes:
+  database:
+  shop:

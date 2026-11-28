@@ -1,0 +1,9 @@
+{
+    "name": "muchat/prestashop-module",
+    "description": "Muchat PrestaShop module tooling",
+    "type": "project",
+    "require-dev": {
+        "prestashop/php-dev-tools": "^5",
+        "phpstan/phpstan": "^1.12"
+    }
+}

@@ -1,0 +1,13 @@
+includes:
+  - vendor/prestashop/php-dev-tools/phpstan/ps-module-extension.neon
+
+parameters:
+  level: 5
+  paths:
+    - module/muchat
+  excludePaths:
+    - module/muchat/translations
+  reportUnmatchedIgnoredErrors: true
+  ignoreErrors:
+    # Cookie stores module values through PrestaShop's magic accessors.
+    - '#^Access to an undefined property Cookie::\$muchat_form_token\.$#'

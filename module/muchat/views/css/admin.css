@@ -1,0 +1,49 @@
+/**
+ * Muchat for PrestaShop
+ *
+ * @author    Muchat
+ * @copyright Since 2025 Muchat
+ * @license   Proprietary. All rights reserved.
+ *
+ * Only layout details the PrestaShop admin theme does not already provide.
+ */
+.muchat-admin .muchat-logo {
+  flex: none;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid #dbe6e9;
+  border-radius: 12px;
+  object-fit: contain;
+}
+.muchat-admin .muchat-welcome-body { max-width: 720px; margin: 8px auto 4px; text-align: center; }
+.muchat-admin .muchat-welcome-body h2 { margin: 16px 0 8px; }
+.muchat-admin .muchat-features,
+.muchat-admin .muchat-steps { display: inline-block; margin: 12px auto; text-align: start; }
+.muchat-admin .muchat-features li { margin: 8px 0; }
+.muchat-admin .muchat-features i { width: 20px; color: #25b9d7; }
+.muchat-admin .muchat-steps li { margin: 6px 0; }
+.muchat-admin .muchat-welcome .panel-footer { height: auto; text-align: center; }
+.muchat-admin .muchat-identity { display: flex; align-items: center; gap: 14px; }
+.muchat-admin .muchat-status { margin: 0 0 6px; }
+.muchat-admin .muchat-meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; }
+.muchat-admin .muchat-meta dt { font-weight: normal; color: #6c868e; }
+.muchat-admin .muchat-meta dd { margin: 0; word-break: break-all; }
+.muchat-admin .muchat-actions { text-align: end; }
+.muchat-admin .muchat-subheading { margin: 20px 0 8px; }
+.muchat-admin .muchat-health li { margin: 4px 0; }
+.muchat-admin .muchat-health i { width: 18px; }
+.muchat-admin .muchat-health-label { display: inline-block; min-width: 220px; color: #363a41; }
+.muchat-admin .panel-footer .muchat-inline { display: inline; }
+.muchat-admin .panel-footer .btn.muchat-danger,
+.muchat-admin .panel-footer .btn.muchat-danger:hover,
+.muchat-admin .panel-footer .btn.muchat-danger:focus { color: #c05c67; }
+.muchat-admin .muchat-code { font-family: SFMono-Regular, Consolas, monospace; text-align: left; }
+.muchat-admin .muchat-guide { margin-top: 8px; }
+.muchat-admin .muchat-guide summary { cursor: pointer; color: #25b9d7; }
+.muchat-admin .muchat-examples { margin: 8px 0; }
+.muchat-admin .muchat-examples td:first-child { width: 120px; white-space: nowrap; }
+.muchat-admin .muchat-fields td { vertical-align: middle; }
+@media (max-width: 991px) {
+  .muchat-admin .muchat-actions { margin-top: 12px; text-align: start; }
+  .muchat-admin .muchat-health-label { min-width: 0; }
+}
